@@ -1,0 +1,1 @@
+he Social Media Engagement Dashboard is a data visualization project that analyzes social media performance using metrics like likes, comments, shares, and impressions. The data is cleaned and processed, then visualized using charts such as bar charts, line charts, and pie charts in Power BI.
